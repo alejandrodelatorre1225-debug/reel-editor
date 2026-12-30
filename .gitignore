@@ -1,0 +1,11 @@
+footage/
+finished/
+work/
+models/
+.venv/
+__pycache__/
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.mp3
