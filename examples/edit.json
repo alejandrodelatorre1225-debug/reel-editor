@@ -4,5 +4,5 @@
   "segments": [{"clip": "sample"}],
   "broll": [{"from": [0, 4], "to": [0, 8], "draw": "views"}],
   "sounds": true,
-  "pops": [{"from": [0, 1], "to": [0, 2], "emoji": "💻", "say": "NO SUBSCRIPTION", "look": "good"}]
+  "pops": [{"from": [0, 12], "to": [0, 14], "emoji": "💻", "say": "NO SUBSCRIPTION", "look": "good"}]
 }
